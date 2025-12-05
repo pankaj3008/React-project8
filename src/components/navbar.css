@@ -1,0 +1,59 @@
+/* Simple clean dark navbar */
+.navbar {
+  background: #222 !important;
+  padding: 12px 0 !important;
+}
+
+/* Brand text */
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: #fff !important;
+}
+
+/* Nav links */
+.navbar-nav .nav-link {
+  color: #ddd !important;
+  font-size: 1.1rem;
+  margin-right: 12px;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #fff !important;
+}
+
+/* Search input simple styling */
+.form-control {
+  height: 38px;
+}
+
+/* Search button */
+.btn-outline-success {
+  color: #28a745 !important;
+  border-color: #28a745 !important;
+}
+
+.btn-outline-success:hover {
+  background: #28a745 !important;
+  color: #fff !important;
+}
+
+/* Offcanvas background */
+.offcanvas {
+  background: #222 !important;
+  color: #fff;
+}
+
+/* Offcanvas nav links */
+.offcanvas .nav-link {
+  color: #ddd !important;
+}
+
+.offcanvas .nav-link:hover {
+  color: #fff !important;
+}
+
+/* Close button visible */
+.offcanvas .btn-close {
+  filter: invert(1);
+}

@@ -1,0 +1,53 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alice",
+      "email": "alice@example.com",
+      "password": "Alice123",
+      "favMatch": {
+        "placeholder" : false
+      }
+    },
+    {
+      "id": 2,
+      "name": "Bob",
+      "email": "bob@example.com",
+      "password": "Bob123",
+      "favMatch": {
+                "placeholder" : false
+
+      }
+    },
+    {
+      "id": 3,
+      "name": "Charlie",
+      "email": "charlie@example.com",
+      "password": "Charlie123",
+      "favMatch": {
+                "placeholder" : false
+
+      }
+    },
+    {
+      "id": 4,
+      "name": "Diana",
+      "email": "diana@example.com",
+      "password": "Diana123",
+      "favMatch": {
+                "placeholder" : false
+
+      }
+    },
+    {
+      "id": 5,
+      "name": "Ethan",
+      "email": "ethan@example.com",
+      "password": "Ethan123",
+      "favMatch": {
+                "placeholder" : false
+
+      }
+    }
+  ]
+}

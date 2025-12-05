@@ -1,0 +1,115 @@
+/* ---------- Global Styling ---------- */
+body {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  background-attachment: fixed;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ---------- Match Card Styling ---------- */
+.match-card {
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.match-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.25);
+}
+
+/* Title */
+.match-title {
+  font-weight: 700;
+  color: #fff;
+}
+
+.match-round {
+  color: #d6e4ff;
+  font-weight: 600;
+}
+
+/* Team Section */
+.w-33 {
+  width: 33%;
+}
+
+.match-card p, 
+.match-card h1, 
+.match-card h3 {
+  color: #fff;
+}
+
+/* Year Text */
+.match-card p b {
+  color: #ffd369;
+}
+
+/* ---------- Favorite Star ---------- */
+.favorite-star {
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.favorite-star:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 10px gold);
+}
+
+/* ---------- Pagination Styling ---------- */
+.pagination-custom button {
+  border-radius: 10px !important;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+}
+
+.pagination-custom .btn {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+.pagination-custom .btn:hover {
+  background: rgba(255, 255, 255, 0.2) !important;
+}
+
+.btn-active {
+  background: #ffd369 !important;
+  color: #000 !important;
+  border-color: #ffd369 !important;
+  font-weight: 700;
+  box-shadow: 0px 0px 10px rgba(255, 211, 105, 0.8);
+}
+
+.pagination-custom .btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn:focus, 
+.btn:active {
+  box-shadow: none !important;
+  background-color: inherit !important;
+  color: inherit !important;
+}
+
+.pagination-custom .btn:focus,
+.pagination-custom .btn:active {
+  background-color: inherit !important;
+  color: inherit !important;
+  box-shadow: none !important;
+}
+
+.pagination-custom .btn.btn-active,
+.pagination-custom .btn.btn-active:focus,
+.pagination-custom .btn.btn-active:active {
+  background: #ffd369 !important;
+  color: #000 !important;
+  border-color: #ffd369 !important;
+  font-weight: 700;
+  box-shadow: 0px 0px 10px rgba(255, 211, 105, 0.8) !important;
+}
+/* ---------- Loading Text ---------- */
+.text-center.mt-4 {
+  color: #fff !important;
+  font-weight: 600;
+}
